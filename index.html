@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ornel | DevOps Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #111827;
+      --surface-2: #1f2937;
+      --accent: #38bdf8;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.18);
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      background: radial-gradient(circle at top, rgba(56, 189, 248, 0.12), transparent 36%),
+                  linear-gradient(180deg, #020617 0%, #0f172a 100%);
+      color: var(--text);
+    }
+
+    body {
+      line-height: 1.6;
+      padding: 24px;
+    }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    header {
+      padding: 32px;
+      background: rgba(15, 23, 42, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      backdrop-filter: blur(14px);
+    }
+
+    .brand {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .brand-avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      display: grid;
+      place-items: center;
+      font-size: 32px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      color: var(--muted);
+      max-width: 680px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: linear-gradient(90deg, #38bdf8, #2563eb);
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+    }
+
+    .cards {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      min-height: 200px;
+    }
+
+    .card h2 {
+      margin-bottom: 14px;
+      font-size: 1.25rem;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .skills {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      margin-top: 16px;
+    }
+
+    .skill {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      border-radius: 14px;
+      padding: 10px 14px;
+      color: #dbeafe;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .project-list {
+      list-style: none;
+      display: grid;
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .project-item {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .project-item h3 {
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    .contact-info {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      background: rgba(15, 23, 42, 0.7);
+      padding: 14px 16px;
+      border-radius: 16px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 24px 0 8px;
+    }
+
+    @media (max-width: 720px) {
+      body { padding: 16px; }
+      .brand { justify-content: center; }
+      .hero-title { text-align: center; }
+      .hero-subtitle { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <div class="brand-avatar">O</div>
+        <div>
+          <p style="color: var(--accent); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8rem;">LionTech Solutions Canada</p>
+          <h1 class="hero-title">Hi, I'm Ornel — DevOps Engineer</h1>
+          <p class="hero-subtitle">I build reliable cloud pipelines, automate deployments, and create modern infrastructure for teams that ship code faster. This profile highlights my skills, projects, and the tools I use every day.</p>
+          <a class="btn-primary" href="#projects">View Projects</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="cards">
+      <article class="card">
+        <h2>About Me</h2>
+        <p>DevOps student at LionTech Solutions Canada focused on cloud-native automation, CI/CD, containerization, and infrastructure as code. Passionate about turning manual workflows into repeatable, secure systems.</p>
+      </article>
+
+      <article class="card">
+        <h2>Skills</h2>
+        <div class="skills">
+          <span class="skill">Docker</span>
+          <span class="skill">Kubernetes</span>
+          <span class="skill">Terraform</span>
+          <span class="skill">GitHub Actions</span>
+          <span class="skill">AWS</span>
+          <span class="skill">Linux</span>
+          <span class="skill">Bash</span>
+          <span class="skill">Monitoring</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Tools</h2>
+        <p>Infrastructure as code, container platforms, observability, and collaboration tools I use regularly.</p>
+        <div class="skills">
+          <span class="skill">Azure DevOps</span>
+          <span class="skill">Git</span>
+          <span class="skill">Prometheus</span>
+          <span class="skill">Grafana</span>
+          <span class="skill">Helm</span>
+          <span class="skill">Ansible</span>
+          <span class="skill">Jenkins</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="card" id="projects">
+      <h2>Projects</h2>
+      <ul class="project-list">
+        <li class="project-item">
+          <h3>Deployment Automation</h3>
+          <p>Created an end-to-end CI/CD pipeline for a web application using GitHub Actions, Docker, and AWS ECS with zero-downtime deployments.</p>
+        </li>
+        <li class="project-item">
+          <h3>Infrastructure as Code</h3>
+          <p>Built reusable Terraform modules to provision VPCs, managed Kubernetes clusters, and secure networking for multi-environment workloads.</p>
+        </li>
+        <li class="project-item">
+          <h3>Monitoring & Alerts</h3>
+          <p>Implemented Prometheus and Grafana dashboards with alert rules for application health, latency, and resource usage.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <div class="contact-item">
+          <strong>Email:</strong>
+          <span>ornel@example.com</span>
+        </div>
+        <div class="contact-item">
+          <strong>Location:</strong>
+          <span>Canada</span>
+        </div>
+        <div class="contact-item">
+          <strong>LinkedIn:</strong>
+          <span>linkedin.com/in/ornel</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Designed for a clean DevOps portfolio experience.</p>
+    </footer>
+  </div>
+</body>
+</html>
